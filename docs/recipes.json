@@ -1,5 +1,199 @@
 [
   {
+    "id": "graces-wedding-brownies",
+    "name": "Grace's Wedding Brownies",
+    "description": "Rich, fudgy chocolate brownies with a crackly top, made with melted dark chocolate, cocoa and chocolate chips",
+    "servings": 8,
+    "time": 70,
+    "difficulty": "easy",
+    "diet": [
+      "vegetarian"
+    ],
+    "cuisine": [
+      "british"
+    ],
+    "meal_type": [
+      "baking",
+      "dessert"
+    ],
+    "date": "2026-12-02",
+    "notes": "Beating the eggs hard for a full three minutes is what gives the brownies their crackly top, so don't cut it short. Let them cool completely before cutting, or they will crumble.",
+    "ingredients": {
+      "Fridge": [
+        {
+          "id": 1,
+          "text": "250 g unsalted butter, softened",
+          "canonical": "butter",
+          "preparation": "softened",
+          "quantity": {
+            "amount": 250.0,
+            "unit": "g",
+            "item": "butter"
+          }
+        },
+        {
+          "id": 5,
+          "text": "3 large eggs",
+          "canonical": "egg",
+          "quantity": {
+            "amount": 3.0,
+            "unit": "large",
+            "item": "eggs"
+          }
+        },
+        {
+          "id": 6,
+          "text": "1 large egg yolk",
+          "canonical": "egg yolk",
+          "quantity": {
+            "amount": 1.0,
+            "unit": "large",
+            "item": "egg yolk"
+          }
+        }
+      ],
+      "Pantry": [
+        {
+          "id": 2,
+          "text": "150 g soft brown sugar",
+          "canonical": "brown sugar",
+          "quantity": {
+            "amount": 150.0,
+            "unit": "g",
+            "item": "brown sugar"
+          }
+        },
+        {
+          "id": 3,
+          "text": "150 g caster sugar",
+          "canonical": "caster sugar",
+          "quantity": {
+            "amount": 150.0,
+            "unit": "g",
+            "item": "caster sugar"
+          }
+        },
+        {
+          "id": 7,
+          "text": "150 g dark chocolate",
+          "canonical": "dark chocolate",
+          "quantity": {
+            "amount": 150.0,
+            "unit": "g",
+            "item": "dark chocolate"
+          },
+          "gluten": {
+            "level": "check"
+          }
+        },
+        {
+          "id": 8,
+          "text": "70 g chocolate chips",
+          "canonical": "chocolate chip",
+          "quantity": {
+            "amount": 70.0,
+            "unit": "g",
+            "item": "chocolate chips"
+          },
+          "gluten": {
+            "level": "check"
+          }
+        },
+        {
+          "id": 9,
+          "text": "60 g plain flour (T45 / Type 405 / Tipo 00)",
+          "canonical": "plain flour",
+          "preparation": "(T45 / Type 405 / Tipo 00)",
+          "quantity": {
+            "amount": 60.0,
+            "unit": "g",
+            "item": "plain flour"
+          },
+          "gluten": {
+            "level": "contains"
+          }
+        },
+        {
+          "id": 10,
+          "text": "60 g cocoa powder",
+          "canonical": "cocoa powder",
+          "quantity": {
+            "amount": 60.0,
+            "unit": "g",
+            "item": "cocoa powder"
+          }
+        },
+        {
+          "id": 11,
+          "text": "1/2 tsp baking powder",
+          "canonical": "baking powder",
+          "quantity": {
+            "amount": 0.5,
+            "unit": "tsp",
+            "item": "baking powder"
+          },
+          "gluten": {
+            "level": "check"
+          }
+        }
+      ],
+      "Condiments": [
+        {
+          "id": 4,
+          "text": "1 tsp vanilla extract",
+          "canonical": "vanilla extract",
+          "quantity": {
+            "amount": 1.0,
+            "unit": "tsp",
+            "item": "vanilla extract"
+          }
+        }
+      ]
+    },
+    "steps": [
+      {
+        "text": "Preheat the oven to 180°C fan / 200°C / Gas 6 and line a 20 x 30 cm baking tray with baking paper."
+      },
+      {
+        "text": "Melt {dark chocolate} in a heatproof bowl over a pan of simmering water, or in the microwave in short bursts. Set aside to cool slightly."
+      },
+      {
+        "text": "Cream together {butter}, {brown sugar}, {caster sugar} and {vanilla extract}."
+      },
+      {
+        "text": "Add {egg} and {egg yolk}, and beat hard for three minutes. This gives the brownies their crackly top.",
+        "durations": [
+          {
+            "seconds": 180,
+            "text": "for three minutes"
+          }
+        ]
+      },
+      {
+        "text": "Fold in the melted chocolate, {chocolate chip}, {plain flour}, {cocoa powder}, {baking powder} and a pinch of sea salt. Scrape the mixture into the tray."
+      },
+      {
+        "text": "Bake for thirty-five to forty minutes, until the top springs back when pressed lightly and the centre no longer wobbles. A skewer should come out with a few moist crumbs.",
+        "durations": [
+          {
+            "seconds": 2400,
+            "text": "for thirty-five to forty minutes"
+          }
+        ]
+      },
+      {
+        "text": "Leave in the tray for ten to fifteen minutes before lifting out, then let it cool completely before cutting.",
+        "durations": [
+          {
+            "seconds": 900,
+            "text": "for ten to fifteen minutes"
+          }
+        ]
+      }
+    ],
+    "tested": true
+  },
+  {
     "id": "nannets-scones",
     "name": "Nannet's Scones",
     "description": "A quick family scone recipe made with butter, egg and milk, baked near the top of a hot oven",

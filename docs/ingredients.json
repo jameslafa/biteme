@@ -53,6 +53,7 @@
     "cumin seed": { "plural": "cumin seeds", "section": "Spices" },
     "curry paste": { "section": "Condiments", "gluten": "check" },
     "curry powder": { "section": "Spices", "gluten": "check" },
+    "dark chocolate": { "section": "Pantry", "gluten": "check" },
     "dark soy sauce": { "section": "Condiments", "gluten": "contains", "gf_swap": "gluten-free dark soy sauce" },
     "demerara sugar": { "section": "Pantry" },
     "egg": { "plural": "eggs", "section": "Fridge" },
