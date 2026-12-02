@@ -1,5 +1,125 @@
 [
   {
+    "id": "nannets-scones",
+    "name": "Nannet's Scones",
+    "description": "A quick family scone recipe made with butter, egg and milk, baked near the top of a hot oven",
+    "servings": 6,
+    "time": 20,
+    "difficulty": "easy",
+    "diet": [
+      "vegetarian"
+    ],
+    "cuisine": [
+      "british"
+    ],
+    "meal_type": [
+      "baking",
+      "dessert"
+    ],
+    "date": "2026-12-02",
+    "notes": "Handle the dough as little as possible, because overworking it makes the scones tough. Add the milk very gradually. You may not need all of it, and the dough should not stick to your fingers. If it does, work in a little more flour. Bake the scones near the top of the oven.",
+    "ingredients": {
+      "Fridge": [
+        {
+          "id": 3,
+          "text": "45 g butter",
+          "canonical": "butter",
+          "quantity": {
+            "amount": 45.0,
+            "unit": "g",
+            "item": "butter"
+          }
+        },
+        {
+          "id": 5,
+          "text": "1 egg",
+          "canonical": "egg",
+          "quantity": {
+            "amount": 1.0,
+            "item": "egg"
+          }
+        },
+        {
+          "id": 6,
+          "text": "120 ml milk",
+          "canonical": "milk",
+          "quantity": {
+            "amount": 120.0,
+            "unit": "ml",
+            "item": "milk"
+          }
+        }
+      ],
+      "Pantry": [
+        {
+          "id": 1,
+          "text": "255 g plain flour (T45 / Type 405 / Tipo 00), plus extra for dusting",
+          "canonical": "plain flour",
+          "preparation": "(T45 / Type 405 / Tipo 00), plus extra for dusting",
+          "quantity": {
+            "amount": 255.0,
+            "unit": "g",
+            "item": "plain flour"
+          },
+          "gluten": {
+            "level": "contains"
+          }
+        },
+        {
+          "id": 2,
+          "text": "4 tsp baking powder",
+          "canonical": "baking powder",
+          "quantity": {
+            "amount": 4.0,
+            "unit": "tsp",
+            "item": "baking powder"
+          },
+          "gluten": {
+            "level": "check"
+          }
+        },
+        {
+          "id": 4,
+          "text": "30 g caster sugar",
+          "canonical": "caster sugar",
+          "quantity": {
+            "amount": 30.0,
+            "unit": "g",
+            "item": "caster sugar"
+          }
+        }
+      ]
+    },
+    "steps": [
+      {
+        "text": "Preheat the oven to 200°C / 180°C fan / Gas 6."
+      },
+      {
+        "text": "Whisk together {plain flour} and {baking powder} in a bowl so the raising agent is evenly distributed. Rub in {butter} with your fingertips until the mixture looks like breadcrumbs, then stir in {caster sugar}."
+      },
+      {
+        "text": "Beat {egg} and add it gradually to the breadcrumb mixture."
+      },
+      {
+        "text": "Add {milk} very gradually, starting with half to three-quarters of it, until you have a dough that doesn't stick to your fingers. If it is too sticky, add a little more flour."
+      },
+      {
+        "text": "Roll out the dough on a floured surface to 1.5 cm thick, then cut into rounds."
+      },
+      {
+        "text": "Bake near the top of the oven for eight to nine minutes.",
+        "durations": [
+          {
+            "seconds": 540,
+            "text": "for eight to nine minutes"
+          }
+        ]
+      }
+    ],
+    "serving_suggestions": "Serve warm, split in half, with butter and jam. For a traditional cream tea, use clotted cream and strawberry jam. If you can't find clotted cream, thick whipped cream or mascarpone works well instead.",
+    "tested": true
+  },
+  {
     "id": "creamy-pumpkin-soup",
     "name": "Creamy Pumpkin Soup",
     "description": "A quick, velvety pumpkin soup made with onion, garlic and stock, finished with cream",
@@ -6506,7 +6626,7 @@
     ],
     "meal_type": [
       "baking",
-      "breakfast"
+      "dessert"
     ],
     "date": "2026-02-10",
     "notes": "Keep the margarine cold – this helps create a flaky texture. Don't overwork the dough, just bring it together gently. Best eaten fresh on the day, but they freeze well too. Just defrost at room temperature and reheat in a hot oven for a few minutes.",

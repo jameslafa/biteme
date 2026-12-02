@@ -7,7 +7,7 @@ time: 30
 difficulty: easy
 diet: [vegan]
 cuisine: [british]
-meal_type: [baking, breakfast]
+meal_type: [baking, dessert]
 date: 2026-02-10
 ---
 
